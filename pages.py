@@ -7,7 +7,7 @@ def page_count(total, per_page):
 
 
 def page(items, number, per_page=20):
-    """The items of page `number`, counted from 1. A page that does not exist is refused."""
+    """The items of page `number`, counted from 1. Raises ValueError for a page that does not exist."""
     if number < 1 or number >= page_count(len(items), per_page):
         raise ValueError(f"there is no page {number}")
     start = (number - 1) * per_page
