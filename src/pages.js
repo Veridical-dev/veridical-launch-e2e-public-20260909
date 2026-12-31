@@ -5,7 +5,7 @@ function pageCount(total, perPage) {
 
 /** The first and the last position of page `number`, for "Showing 21 to 40". */
 function pageWindow(number, perPage = 20) {
-  const start = number * perPage;
+  const start = (number - 1) * perPage;
   return { start, end: start + perPage };
 }
 
