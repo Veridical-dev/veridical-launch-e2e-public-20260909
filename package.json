@@ -1,0 +1,13 @@
+{
+  "name": "pager-y4",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "test": "jest"
+  },
+  "devDependencies": {
+    "jest": "29.7.0"
+  },
+  "packageManager": "yarn@4.9.2"
+}
